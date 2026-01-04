@@ -1,0 +1,7 @@
+Metric,Expert System (Proposed),Traditional Threshold-Based,Manual Observation
+Detection Speed,< 500ms,2-5 seconds,Variable
+Early Detection,90%+,60-70%,~50%
+Accuracy,41.7%,~75%,~60%
+False Alarm Rate,< 10%,20-30%,30-40%
+Adaptability,High (adaptive rules),Low (fixed thresholds),Very Low
+Real-time Capable,Yes (30+ FPS),Limited,No

@@ -1,0 +1,9 @@
+,Value
+Total Frames,1000
+Overall Accuracy,41.70%
+Average EAR,0.259
+Average MAR,0.300
+Average Confidence,0.441
+Alert Frames,417
+Moderate Fatigue Frames,546
+Severe Drowsiness Frames,37
